@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gamudaland.github.io/norton-park/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://gamudaland.github.io/norton-park/images/hero_aerial.jpg</image:loc>
+      <image:title>Phối cảnh tổng thể dự án Norton Park — A Gamuda Land Community</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gamudaland.github.io/norton-park/images/location_map.jpg</image:loc>
+      <image:title>Bản đồ vị trí và liên kết vùng Norton Park mặt tiền Quốc lộ 13</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gamudaland.github.io/norton-park/images/master_plan.jpg</image:loc>
+      <image:title>Mặt bằng tổng thể 54 tiện ích và công viên rừng Miyawaki 2,5 ha Norton Park</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gamudaland.github.io/norton-park/images/floor_t2_3.jpg</image:loc>
+      <image:title>Mặt bằng tầng điển hình Tầng 2 và Tầng 3 Phân khu B Norton Park</image:title>
+    </image:image>
+  </url>
+</urlset>
