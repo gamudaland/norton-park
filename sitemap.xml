@@ -18,9 +18,39 @@
       <image:loc>https://gamudaland.github.io/norton-park/images/master_plan.jpg</image:loc>
       <image:title>Mặt bằng tổng thể 54 tiện ích và công viên rừng Miyawaki 2,5 ha Norton Park</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://gamudaland.github.io/norton-park/gia-ban-norton-park.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://gamudaland.github.io/norton-park/mat-bang-norton-park.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://gamudaland.github.io/norton-park/images/floor_t2_3.jpg</image:loc>
       <image:title>Mặt bằng tầng điển hình Tầng 2 và Tầng 3 Phân khu B Norton Park</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://gamudaland.github.io/norton-park/vi-tri-norton-park.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://gamudaland.github.io/norton-park/tien-ich-norton-park.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://gamudaland.github.io/norton-park/tien-do-norton-park.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
 </urlset>
